@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>She Forgave You!</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    text-align: center;
+    color: #fff;
+  }.container { animation: fadeIn 1s ease-in-out; }
+
+h1 { font-size: 3rem; margin-bottom: 10px; }
+
+p { font-size: 1.3rem; margin-bottom: 25px; }
+
+.heart-photo { width: 200px; height: 200px; background-image: url('your-photo.jpg'); /* Replace with your hosted link */ background-size: cover; background-position: center; clip-path: path('M 10,30 A 20,20 0,0,1 50,30 A 20,20 0,0,1 90,30 Q 90,60 50,90 Q 10,60 10,30 z'); margin: 0 auto 25px; }
+
+@keyframes fadeIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } } </style>
+
+</head>
+<body>
+<div class="container">
+  <div class="heart-photo"></div>
+  <h1>Thank You Cutie for forgiving me! ❤️</h1>
+  <p>I will keep improving myself.</p>
+</div><!-- Canvas Confetti --><script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script><script>
+  function shootConfetti() {
+    var duration = 3 * 1000;
+    var end = Date.now() + duration;
+
+    (function frame() {
+      confetti({ particleCount: 5, spread: 60 });
+      if (Date.now() < end) {
+        requestAnimationFrame(frame);
+      }
+    })();
+  }
+
+  window.onload = shootConfetti;
+</script></body>
+<audio id="bgMusic" autoplay loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+</html>
